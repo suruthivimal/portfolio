@@ -2,19 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Suruthivimal | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suruthivimal S | AI &amp; Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Suruthivimal S — B.Tech AI & Data Science graduate specializing in Machine Learning, Deep Learning, NLP, Tamil OCR, Document Layout Detection, Knowledge Graphs, and RAG applications." />
+  <meta name="theme-color" content="#440061" />
+  <meta property="og:title" content="Suruthivimal S | AI, NLP &amp; LLM Engineer" />
+  <meta property="og:description" content="B.Tech AI & Data Science graduate building ML, Deep Learning, Document AI, Knowledge Graph, and full-stack AI solutions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="profile1.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23440061'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='bold' fill='%23C792E9'%3ESV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
   <header>
     <div class="navbar">
-      <h1>Suruthivimal S</h1>
-      <nav>
+      <div class="navbar-top">
+        <a href="#" class="brand">Suruthivimal S</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <nav id="nav-menu" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#internships">Internships</a>
         <a href="#certs">Certifications</a>
@@ -24,219 +39,372 @@
     </div>
   </header>
 
-  <section class="hero">
-  <div class="hero-content">
-    <h2><span>I’m </span><span class="typing" id="typing"></span></h2>
-    <p><span id="role-text" class="role-text">AI Enthusiast</span></p>
-    <p class="tagline">Passionate about AI, Data Science & Building Smart Solutions</p>
-    <a href="#about" class="hero-btn">Learn More ↓</a>
-  </div>
-</section>
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <span class="hero-badge"><span class="status-dot" aria-hidden="true"></span> Open to AI / ML &amp; LLM Roles</span>
+      <h2><span>I’m </span><span class="typing" id="typing">Suruthivimal</span></h2>
+      <p><span id="role-text" class="role-text">AI, NLP &amp; LLM Engineer</span></p>
+      <p class="tagline">B.Tech AI &amp; Data Science Graduate · Building ML, Deep Learning, Document AI &amp; Full-Stack AI Solutions</p>
+      <div class="hero-actions">
+        <a href="#projects" class="hero-btn">View Projects ↓</a>
+        <a href="suruthivimal_resume.pdf" download class="hero-btn hero-btn-outline">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+      </div>
+      <div class="hero-socials" aria-label="Social links">
+        <a href="https://github.com/suruthivimal" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/suruthivimal" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:suruthivimal.s@gmail.com" class="hero-social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </section>
 
-  <section id="about" class="section fade-in about-modern">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-content">
+  <main>
+    <section id="about" class="section fade-in about-modern">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
         <div class="about-left">
-        <h3>I’m Suruthivimal</h3>
-        <p class="fade-para">
-            I’m currently pursuing B.Tech in Artificial Intelligence and Data Science at CIET.
-            I’m passionate about building intelligent solutions that help people solve real-world problems through technology.
-        </p>
-        <p class="fade-para">
-            I work with Python, Machine Learning, and Data Visualization tools like Power BI and Tableau. I’m always learning, improving, and exploring what AI can do.
-        </p>
+          <h3>I’m Suruthivimal</h3>
+          <p class="fade-para">
+            I’m a B.Tech graduate in Artificial Intelligence and Data Science from Coimbatore Institute of Engineering and Technology, with hands-on experience building Machine Learning, Deep Learning, NLP, and LLM-based applications.
+          </p>
+          <p class="fade-para">
+            My work spans Tamil OCR systems, YOLOv8 document layout detection, Knowledge Graph pipelines, RAG-powered platforms, and end-to-end deployment using Python, PyTorch, TensorFlow, Transformers, FastAPI, and Neo4j.
+          </p>
+        </div>
+        <div class="about-right">
+          <img src="profile1.jpg" alt="Suruthivimal S" class="about-image" />
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section fade-in">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-filters" role="tablist" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">AI / ML &amp; Vision</button>
+        <button type="button" class="filter-btn" data-filter="nlp" role="tab" aria-selected="false">NLP &amp; Document AI</button>
+        <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Data</button>
+      </div>
+
+      <div class="skills-categories">
+        <div class="skill-group" data-category="ml">
+          <h3>AI, Machine Learning &amp; Computer Vision</h3>
+          <div class="skills-grid">
+            <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-badge"><i class="fas fa-fire"></i> PyTorch</span>
+            <span class="skill-badge"><i class="fas fa-brain"></i> TensorFlow</span>
+            <span class="skill-badge"><i class="fas fa-cogs"></i> Scikit-learn</span>
+            <span class="skill-badge"><i class="fas fa-eye"></i> OpenCV</span>
+            <span class="skill-badge"><i class="fas fa-vector-square"></i> YOLOv8</span>
+            <span class="skill-badge"><i class="fas fa-layer-group"></i> U-Net &amp; ResNet50</span>
+            <span class="skill-badge"><i class="fas fa-network-wired"></i> ViT &amp; BiLSTM</span>
+          </div>
         </div>
 
-    <div class="about-right">
-      <img src="profile1.jpg" alt="Suruthivimal" class="about-image" />
-    </div>
-  </div>
-</section>
+        <div class="skill-group" data-category="nlp">
+          <h3>NLP, LLMs &amp; Document Intelligence</h3>
+          <div class="skills-grid">
+            <span class="skill-badge"><i class="fas fa-robot"></i> Transformers</span>
+            <span class="skill-badge"><i class="fas fa-tags"></i> NER &amp; Relation Extraction</span>
+            <span class="skill-badge"><i class="fas fa-book-open"></i> RAG Pipelines</span>
+            <span class="skill-badge"><i class="fas fa-file-alt"></i> Layout Detection &amp; OCR</span>
+            <span class="skill-badge"><i class="fas fa-project-diagram"></i> Knowledge Graphs</span>
+            <span class="skill-badge"><i class="fas fa-language"></i> Tamil Tokenization</span>
+          </div>
+        </div>
 
-
-  <section id="skills" class="section fade-in">
-  <h2 class="section-title">Skills</h2>
-  <div class="skills-grid">
-    <span class="skill-badge"><i class="fab fa-python"></i> Python</span>
-    <span class="skill-badge"><i class="fas fa-robot"></i> Machine Learning</span>
-    <span class="skill-badge"><i class="fas fa-chart-bar"></i> Power BI</span>
-    <span class="skill-badge"><i class="fas fa-database"></i> MySQL</span>
-    <span class="skill-badge"><i class="fas fa-chart-pie"></i> Tableau</span>
-    <span class="skill-badge"><i class="fas fa-fire"></i> Flask</span>
-    <span class="skill-badge"><i class="fas fa-stream"></i> Streamlit</span>
-  </div>
-</section>
-
-
-
-  <section id="projects" class="section fade-in">
-  <h2 class="section-title">Projects</h2>
-
-  <div class="project-flex fade-in-scroll">
-    <div class="project-img">
-      <img src="jaundice.png" alt="Jaundice Detection Project" />
-    </div>
-    <div class="project-details">
-      <h3>Jaundice Detection</h3>
-      <p>A Flask-based deep learning app using U-Net to detect jaundice in newborns. Built for healthcare diagnostics.</p>
-      <div class="project-tags">
-        <span>Python</span>
-        <span>Flask</span>
-        <span>U-Net</span>
+        <div class="skill-group" data-category="web">
+          <h3>Web, Databases &amp; Analytics</h3>
+          <div class="skills-grid">
+            <span class="skill-badge"><i class="fas fa-bolt"></i> FastAPI</span>
+            <span class="skill-badge"><i class="fas fa-server"></i> Flask</span>
+            <span class="skill-badge"><i class="fas fa-stream"></i> Streamlit</span>
+            <span class="skill-badge"><i class="fas fa-code"></i> Next.js</span>
+            <span class="skill-badge"><i class="fas fa-database"></i> SQL &amp; PostgreSQL</span>
+            <span class="skill-badge"><i class="fas fa-share-alt"></i> Neo4j &amp; FAISS</span>
+            <span class="skill-badge"><i class="fas fa-cloud"></i> Firebase</span>
+            <span class="skill-badge"><i class="fas fa-chart-bar"></i> Power BI</span>
+            <span class="skill-badge"><i class="fas fa-chart-pie"></i> Tableau</span>
+          </div>
+        </div>
       </div>
-      <div class="project-buttons">
-        <a href="https://github.com/Suruthimeow13/jaundice-detection" class="project-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+    </section>
+
+    <section id="education" class="education-section">
+      <h2 class="section-title">Education</h2>
+
+      <div class="timeline">
+        <div class="line" id="edu-line"></div>
+
+        <div class="edu-box fade-box">
+          <h3>B.Tech in Artificial Intelligence &amp; Data Science</h3>
+          <p>Coimbatore Institute of Engineering and Technology | Nov 2022 – May 2026</p>
+          <p class="edu-grade">CGPA: 8.46 / 10</p>
+        </div>
+
+        <div class="edu-box fade-box">
+          <h3>Higher Secondary Education (HSC)</h3>
+          <p>Govt. Girls Higher Secondary School | June 2021 – Mar 2022</p>
+          <p class="edu-grade">Score: 89.67%</p>
+        </div>
+
+        <div class="edu-box fade-box">
+          <h3>Secondary Education (SSLC)</h3>
+          <p>Govt. Girls Higher Secondary School | June 2019 – Mar 2020</p>
+          <p class="edu-grade">Score: 87.4%</p>
+        </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <div class="project-flex fade-in-scroll reverse">
-    <div class="project-img">
-      <img src="texttoimage.png" alt="Text-to-Image Project" />
-    </div>
-    <div class="project-details">
-      <h3>Text-to-Image Generator</h3>
-      <p>Generate creative visuals from text prompts using OpenAI's DALL·E and Streamlit UI. A smart AI tool for designers and researchers.</p>
-      <div class="project-tags">
-        <span>Streamlit</span>
-        <span>OpenAI</span>
-        <span>DALL·E</span>
+    <section id="projects" class="section fade-in">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-flex fade-in-scroll">
+        <div class="project-img">
+          <button type="button" class="project-img-btn" data-src="support-ai.webp" data-caption="SupportAI – Executive Intelligence Dashboard" aria-label="Preview SupportAI screenshot">
+            <img src="support-ai.webp" alt="SupportAI Customer Support Intelligence Platform" loading="lazy" />
+            <span class="zoom-hint"><i class="fas fa-expand-alt"></i></span>
+          </button>
+        </div>
+        <div class="project-details">
+          <h3>SupportAI – Customer Support Intelligence Platform</h3>
+          <div class="project-highlights">
+            <span class="highlight-pill"><i class="fas fa-chart-line"></i> 99.91% Intent Accuracy</span>
+            <span class="highlight-pill"><i class="fas fa-search"></i> 100% RAG Hit@3</span>
+          </div>
+          <p>An end-to-end full-stack customer support triage, SLA management, Knowledge Base RAG, and AI draft response platform. Combines TF-IDF + LinearSVC intent classification, RoBERTa sentiment detection, hybrid priority scoring, and dense <code>all-MiniLM-L6-v2</code> semantic retrieval with a Next.js executive dashboard.</p>
+          <div class="project-tags">
+            <span>FastAPI</span>
+            <span>Next.js</span>
+            <span>PostgreSQL</span>
+            <span>Scikit-learn</span>
+            <span>RoBERTa</span>
+            <span>RAG</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/suruthivimal/customer-support-ai" class="project-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
       </div>
-      <div class="project-buttons">
-        <a href="https://github.com/Suruthimeow13/text-toimage" class="project-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+
+      <div class="project-flex fade-in-scroll reverse">
+        <div class="project-img">
+          <button type="button" class="project-img-btn" data-src="jaundice.webp" data-caption="Neonatal Jaundice Detection System" aria-label="Preview Neonatal Jaundice Detection screenshot">
+            <img src="jaundice.webp" alt="Neonatal Jaundice Detection System" loading="lazy" />
+            <span class="zoom-hint"><i class="fas fa-expand-alt"></i></span>
+          </button>
+        </div>
+        <div class="project-details">
+          <h3>Neonatal Jaundice Detection System</h3>
+          <div class="project-highlights">
+            <span class="highlight-pill"><i class="fas fa-award"></i> National Conference Presentation</span>
+          </div>
+          <p>A deep learning-based medical image analysis system using CNN / U-Net architectures to detect jaundice in newborns. Deployed as a Flask web application with real-time screening, nearby pediatric hospital lookup, and downloadable PDF diagnostic reports.</p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>TensorFlow</span>
+            <span>U-Net</span>
+            <span>OpenCV</span>
+            <span>Flask</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/suruthivimal/Jaundice-Detection-System" class="project-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
 
-  <div class="project-flex fade-in-scroll">
-    <div class="project-img">
-      <img src="savorydelight.png" alt="Savory Delight Website" />
-    </div>
-    <div class="project-details">
-      <h3>Savory Delight Website</h3>
-      <p>A fully responsive restaurant website with beautiful UI, food categories, and customer interaction design.</p>
-      <div class="project-tags">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>Flask-Mail</span>
+      <div class="project-flex fade-in-scroll">
+        <div class="project-img">
+          <button type="button" class="project-img-btn" data-src="savorydelight.webp" data-caption="Savory Delight Restaurant Website" aria-label="Preview Savory Delight screenshot">
+            <img src="savorydelight.webp" alt="Savory Delight Website" loading="lazy" />
+            <span class="zoom-hint"><i class="fas fa-expand-alt"></i></span>
+          </button>
+        </div>
+        <div class="project-details">
+          <h3>Savory Delight Website</h3>
+          <p>A responsive restaurant web application designed for menu exploration, online table reservations, gallery viewing, contact inquiries, and job applications with Flask-Mail backend integration.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Flask</span>
+            <span>Flask-Mail</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://github.com/suruthivimal/savory-delight-website" class="project-btn" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
       </div>
-      <div class="project-buttons">
-        <a href="https://github.com/Suruthimeow13/savory-delight-website" class="project-btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+    </section>
+
+    <section id="internships" class="section fade-in">
+      <h2 class="section-title">Internships</h2>
+      <div class="internship-grid">
+
+        <div class="internship-card fade-in-scroll">
+          <div class="internship-header">
+            <h3>AI/LLM Intern <span>@ DeffoTech AI</span></h3>
+            <span class="internship-date">Aug 2025 – June 2026</span>
+          </div>
+          <p>Built end-to-end document intelligence, Tamil OCR (ViT &amp; BiLSTM with CTC Loss), and information retrieval workflows using Python, PyTorch, Transformers, Neo4j, and FAISS.</p>
+
+          <div class="internship-subprojects">
+            <div class="subproject-item">
+              <div class="subproject-title-row">
+                <h4>Tamil Document Layout Detection (DLA)</h4>
+                <span>May 2026 – June 2026</span>
+              </div>
+              <div class="project-highlights">
+                <span class="highlight-pill"><i class="fas fa-bullseye"></i> 95.9% mAP@50</span>
+                <span class="highlight-pill"><i class="fas fa-check-circle"></i> 93.6% Precision</span>
+                <span class="highlight-pill"><i class="fas fa-chart-line"></i> 93.3% Recall</span>
+                <span class="highlight-pill"><i class="fas fa-layer-group"></i> 88.9% mAP@50–95</span>
+              </div>
+              <p>Built a two-stage YOLOv8m ensemble (DocLayNet + fine-tuned Tamil model) across 10 layout classes—including poems, tables, titles, paragraphs, headers, and footers—integrated with OCR cropping pipelines.</p>
+            </div>
+
+            <div class="subproject-item">
+              <div class="subproject-title-row">
+                <h4>Knowledge Graph Pipeline for Tamil Documents</h4>
+                <span>Oct 2025 – Feb 2026</span>
+              </div>
+              <div class="project-highlights">
+                <span class="highlight-pill"><i class="fas fa-sitemap"></i> 6-Stage XLM-R Pipeline</span>
+                <span class="highlight-pill"><i class="fas fa-project-diagram"></i> 712 Relation Schema</span>
+                <span class="highlight-pill"><i class="fas fa-database"></i> Neo4j + FAISS</span>
+              </div>
+              <p>Built an end-to-end Tamil NLP pipeline—sentence boundary detection, pronoun resolution, morphological tokenization, NER, entity canonicalization, and SentenceTransformer relation extraction—to load structured triplets into Neo4j with FAISS retrieval.</p>
+            </div>
+          </div>
+
+          <div class="internship-tags">
+            <span>YOLOv8</span>
+            <span>PyTorch</span>
+            <span>ViT &amp; BiLSTM</span>
+            <span>Transformers</span>
+            <span>NER</span>
+            <span>Knowledge Graphs</span>
+            <span>Neo4j</span>
+            <span>FAISS</span>
+          </div>
+        </div>
+
+        <div class="internship-card fade-in-scroll">
+          <div class="internship-header">
+            <h3>AI Intern <span>@ Lavendal Consulting</span></h3>
+            <span class="internship-date">May 2025 – June 2025</span>
+          </div>
+          <p>Developed <strong>Lynk</strong>, an AI-powered mobile application providing image-based recommendations. Implemented ResNet50 models with TensorFlow, managed Firebase backend integration, and supported model training, testing, and deployment using Android Studio.</p>
+          <div class="internship-tags">
+            <span>TensorFlow</span>
+            <span>ResNet50</span>
+            <span>Firebase</span>
+            <span>Android Studio</span>
+          </div>
+        </div>
+
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <section id="certs" class="section fade-in">
+      <h2 class="section-title">Certifications</h2>
+      <div class="cert-badge-grid">
 
+        <div class="cert-badge fade-in-scroll">
+          <div class="cert-icon"><i class="fas fa-cogs"></i></div>
+          <div class="cert-text">
+            <h3>Introduction to Machine Learning</h3>
+            <p>NPTEL · Nov 2024</p>
+            <a href="https://drive.google.com/open?id=1KnjnoH-X4vFcx57n7cT32fZ6NGGsbt32&usp=drive_copy" target="_blank" rel="noopener noreferrer" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
 
-  <section id="internships" class="section fade-in">
-  <h2 class="section-title">Internships</h2>
-  <div class="internship-grid">
+        <div class="cert-badge fade-in-scroll">
+          <div class="cert-icon"><i class="fas fa-brain"></i></div>
+          <div class="cert-text">
+            <h3>Applied Generative AI Certification</h3>
+            <p>Infosys Springboard · Nov 2024</p>
+            <a href="https://drive.google.com/file/d/1IiMv2LYZFEX_8Gb3pI76du_OYxMgDgLC/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
 
-    <div class="internship-card fade-in-scroll">
-      <h3>AI Intern <span>@ Lavendel</span></h3>
-      <p>Built image-based recommendation systems for the Lynk dating app using deep learning and feature matching techniques.</p>
-      <div class="internship-tags">
-        <span>Android Studio</span>
-        <span>Firebase</span>
-        <span>TensorFlow</span>
-        <span>ResNet50</span>
-  </div>
-    </div>
+        <div class="cert-badge fade-in-scroll">
+          <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="cert-text">
+            <h3>Data Visualization: Empowering Business Insights</h3>
+            <p>Tata Group (Forage) · Aug 2024</p>
+            <a href="https://drive.google.com/file/d/1zRBRPweBhnsQeKhHN4UMTt1TOQLlpVXo/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
 
-    <div class="internship-card fade-in-scroll">
-      <h3>Data Science Intern <span>@ SkillUpWard</span></h3>
-      <p>Performed end-to-end machine learning and data analysis tasks on real datasets, gaining hands-on experience in model building and evaluation.</p>
-      <div class="internship-tags">
-        <span>Python</span>
-        <span>scikit-learn</span>
-        <span>Pandas</span>
-        <span>Matplotlib</span>
-    </div>
+        <div class="cert-badge fade-in-scroll">
+          <div class="cert-icon"><i class="fas fa-robot"></i></div>
+          <div class="cert-text">
+            <h3>Artificial Intelligence Foundation Certificate</h3>
+            <p>Infosys Springboard · Jul 2024</p>
+            <a href="https://drive.google.com/file/d/1BeI3sFfDPKMvtAd1K_RW8GuuGxF7ri7W/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
 
-  </div>
-</section>
+        <div class="cert-badge fade-in-scroll">
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <div class="cert-text">
+            <h3>Python for Data Science</h3>
+            <p>NPTEL · Apr 2024</p>
+            <a href="https://drive.google.com/open?id=1W-aHoiVmIQ43hAxzbXKKks1Gmjna9GFC&usp=drive_copy" target="_blank" rel="noopener noreferrer" class="cert-btn">View Certificate</a>
+          </div>
+        </div>
 
-
-
-  <section id="certs" class="section fade-in">
-  <h2 class="section-title">Certifications</h2>
-  <div class="cert-badge-grid">
-
-    <div class="cert-badge fade-in-scroll">
-      <div class="cert-icon"><i class="fas fa-brain"></i></div>
-      <div class="cert-text">
-        <h3>Applied Generative AI</h3>
-        <p>Infosys Springboard</p>
-        <a href="https://drive.google.com/file/d/1IiMv2LYZFEX_8Gb3pI76du_OYxMgDgLC/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate</a>
       </div>
-    </div>
+    </section>
 
-    <div class="cert-badge fade-in-scroll">
-      <div class="cert-icon"><i class="fas fa-robot"></i></div>
-      <div class="cert-text">
-        <h3>AI Foundation</h3>
-        <p>Infosys Springboard</p>
-        <a href="https://drive.google.com/file/d/1BeI3sFfDPKMvtAd1K_RW8GuuGxF7ri7W/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate</a>
+    <section id="contact" class="section fade-in contact-cta">
+      <h2 class="section-title">Let’s Work Together</h2>
+      <p class="contact-subtext">Open to exciting opportunities and collaborations in AI, ML, NLP, LLMs, or full-stack AI development — let’s build something impactful together.</p>
+
+      <div class="cta-buttons fade-in-scroll">
+        <a href="mailto:suruthivimal.s@gmail.com" class="cta-btn">
+          <i class="fas fa-envelope"></i> Email Me
+        </a>
+        <button type="button" id="copy-email-btn" class="cta-btn cta-btn-secondary" data-email="suruthivimal.s@gmail.com">
+          <i class="fas fa-copy"></i> <span>Copy Email</span>
+        </button>
+        <a href="https://linkedin.com/in/suruthivimal" target="_blank" rel="noopener noreferrer" class="cta-btn">
+          <i class="fab fa-linkedin"></i> Connect on LinkedIn
+        </a>
+        <a href="https://github.com/suruthivimal" target="_blank" rel="noopener noreferrer" class="cta-btn">
+          <i class="fab fa-github"></i> View GitHub
+        </a>
       </div>
-    </div>
-
-    <div class="cert-badge fade-in-scroll">
-      <div class="cert-icon"><i class="fab fa-python"></i></div>
-      <div class="cert-text">
-        <h3>Python for Data Science</h3>
-        <p>NPTEL (77%)</p>
-        <a href="https://drive.google.com/open?id=1W-aHoiVmIQ43hAxzbXKKks1Gmjna9GFC&usp=drive_copy" target="_blank" class="cert-btn">View Certificate</a>
-      </div>
-    </div>
-
-    <div class="cert-badge fade-in-scroll">
-      <div class="cert-icon"><i class="fas fa-cogs"></i></div>
-      <div class="cert-text">
-        <h3>Introduction to Machine Learning</h3>
-        <p>NPTEL (50%)</p>
-        <a href="https://drive.google.com/open?id=1KnjnoH-X4vFcx57n7cT32fZ6NGGsbt32&usp=drive_copy" target="_blank" class="cert-btn">View Certificate</a>
-      </div>
-    </div>
-
-    <div class="cert-badge fade-in-scroll">
-      <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
-      <div class="cert-text">
-        <h3>Data Visualization</h3>
-        <p>Tata Group (Forage)</p>
-        <a href="https://drive.google.com/file/d/1zRBRPweBhnsQeKhHN4UMTt1TOQLlpVXo/view?usp=drive_link" target="_blank" class="cert-btn">View Certificate</a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-
-
-  <section id="contact" class="section fade-in contact-cta">
-  <h2 class="section-title">Let’s Work Together</h2>
-  <p class="contact-subtext">Open to exciting collaborations in AI, ML, or web development — let’s build something impactful together.</p>
-
-  <div class="cta-buttons fade-in-scroll">
-    <a href="mailto:suruthivimal999@gmail.com" class="cta-btn">
-      <i class="fas fa-envelope"></i> Email Me
-    </a>
-    <a href="https://linkedin.com/in/suruthivimal" target="_blank" class="cta-btn">
-      <i class="fab fa-linkedin"></i> Connect on LinkedIn
-    </a>
-    <a href="https://github.com/Suruthimeow13" target="_blank" class="cta-btn">
-      <i class="fab fa-github"></i> View GitHub
-    </a>
-  </div>
-</section>
-
-
-
+    </section>
+  </main>
 
   <footer>
-    <p>© 2025 Suruthivimal | Made with ❤️</p>
+    <p>© 2026 Suruthivimal S | Made with ❤️</p>
   </footer>
+
+  <!-- Project Screenshot Lightbox -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close image preview">
+        <i class="fas fa-times"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
 
   <script src="script.js"></script>
 </body>
